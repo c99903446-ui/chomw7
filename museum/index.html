@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>팔금산 미술관 · Palgeumsan Museum of Art</title>
+<meta name="description" content="예술과 유물이 만나는 사유의 공간, 팔금산 미술관. 부산광역시 동래구 충렬대로107번길 104">
+<meta name="theme-color" content="#141513">
+<meta property="og:title" content="팔금산 미술관 · Palgeumsan Museum of Art">
+<meta property="og:description" content="예술과 유물이 만나는 사유의 공간, 팔금산 미술관.">
+<meta property="og:image" content="img/hero-3.webp">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="ab hm">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="header" id="header">
+  <div class="header-row">
+    <button class="icon-btn" id="menuBtn" aria-label="전체메뉴 열기" aria-expanded="false" aria-controls="drawer"><span class="burger"></span></button>
+    <a class="logo" href="index.html" aria-label="팔금산 미술관 처음으로">
+      <img src="img/mark-light.png" alt="八金山 美術館">
+    </a>
+    <a class="icon-btn" href="tel:051-552-8038" aria-label="전화 걸기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+    </a>
+  </div>
+  <nav class="gnb" aria-label="주 메뉴">
+    <a href="collection.html">소장품</a>
+    <a href="about.html">미술관 소개</a>
+    <a href="programs.html">프로그램</a>
+    <a href="news.html">소식</a>
+    <a href="visit.html">관람안내</a>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="전체메뉴">
+    <a href="collection.html"><b>소장품</b><small>청자 · 백자 · 채색·색유</small></a>
+    <a href="about.html"><b>미술관 소개</b><small>예술과 유물의 만남</small></a>
+    <a href="programs.html"><b>프로그램</b><small>강좌 · 문화포럼 · 심포지엄 · 문화기행</small></a>
+    <a href="news.html"><b>소식</b><small>안내와 활동</small></a>
+    <a href="visit.html"><b>관람안내</b><small>관람시간 · 오시는 길 · 자주 묻는 질문</small></a>
+  </nav>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ① 첫 화면: 대표 소장품 -->
+<section class="ab-hero hm-hero" aria-roledescription="carousel" aria-label="대표 소장품">
+  <div class="hm-slides">
+    <figure class="ab-photo hm-slide is-on" aria-roledescription="slide" aria-label="1 / 3"><img src="img/hero-1.webp" width="1200" height="1602" alt="양옆에 대롱 모양 귀가 달리고 굵은 빙렬이 퍼진 청자 병" fetchpriority="high"><figcaption>청자 관이병</figcaption></figure>
+    <figure class="ab-photo hm-slide" aria-roledescription="slide" aria-label="2 / 3" aria-hidden="true"><img src="img/hero-2.webp" width="1200" height="1600" alt="푸른 유약 위에 붉은 반점이 번진, 입이 꽃잎 모양인 병과 작은 항아리" loading="lazy"><figcaption>균요 천청유 화구병과 작은 항아리</figcaption></figure>
+    <figure class="ab-photo hm-slide" aria-roledescription="slide" aria-label="3 / 3" aria-hidden="true"><img src="img/hero-3.webp" width="1200" height="1599" alt="관을 쓰고 용머리 장식 의자에 앉은 송 휘종의 청자 좌상" loading="lazy"><figcaption>여요 청자 휘종 좌상</figcaption></figure>
+  </div>
+  <div class="wrap ab-hero-in">
+    <p class="ab-eyebrow">PALGEUMSAN MUSEUM OF ART<i> · 八金山 美術館</i></p>
+    <h1>예술과 유물이<br>만나는 <em>사유의 공간</em></h1>
+    <p class="ab-sub">유물을 보고, 예술을 느끼고, 함께 사유하는 시간</p>
+    <div class="ab-cta">
+      <a class="ab-btn" href="collection.html">소장품 보러 가기 <span aria-hidden="true">↗</span></a>
+      <a class="ab-btn ghost" href="about.html">미술관 소개 <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hm-ctrl">
+      <button type="button" id="prev" aria-label="이전 작품">&#8249;</button>
+      <span id="count" aria-live="polite">1 / 3</span>
+      <button type="button" id="next" aria-label="다음 작품">&#8250;</button>
+      <button type="button" id="pause" class="hm-pause" aria-label="자동 넘김 멈춤" aria-pressed="false"></button>
+      <span class="hm-bar" aria-hidden="true"><i id="bar"></i></span>
+    </div>
+  </div>
+  <a class="ab-scroll" href="#identity">아래로</a>
+</section>
+
+<!-- ② 미술관은 + 지금 미술관에서는 -->
+<section class="ab-dark ab-identity" id="identity">
+  <div class="wrap">
+    <h2 class="ab-fill" id="fillText">팔금산 미술관은 유물을 진열만 하는 곳이 아닙니다. 한 점의 도자 앞에 오래 머물며, 그 안의 시간과 아름다움을 함께 생각하는 곳입니다.</h2>
+    <div class="ab-intro reveal">
+      <p>청자를 중심으로 백자, 채색·색유 자기를 가까이 두고 감상합니다. 유리 진열장 너머가 아니라 탁자 위에서, 손 가까이에서 유물을 살펴봅니다.</p>
+      <p>강좌와 문화포럼, 차를 나누는 다회를 통해 배운 것을 이야기로 나눕니다.</p>
+    </div>
+    <header class="ab-head reveal"><p class="ab-kicker">Now</p><h2>지금 미술관에서는</h2></header>
+    <ul class="ab-cards">
+      <li class="reveal"><a href="collection.html">
+        <img src="img/a05.webp" alt="잔금무늬가 촘촘한 팔각 청자 접시" loading="lazy">
+        <span class="ab-card-txt"><small>Collection</small><b>도자 소장품<br><span class="ab-num"><span id="workCount">—</span>점</span></b><span class="ab-card-more" id="catCount"></span></span>
+      </a></li>
+      <li class="reveal"><a href="programs.html">
+        <img src="img/ab-lecture.webp" alt="관장이 홍백 도자 편병을 들고 수강생들에게 설명하는 모습" loading="lazy">
+        <span class="ab-card-txt"><small>Lecture</small><b>손 가까이에서 배우는<br>유물 감상 강좌</b></span>
+      </a></li>
+      <li class="reveal"><a href="programs.html">
+        <img src="img/ab-forum.webp" alt="긴 탁자에 둘러앉아 발표를 듣는 문화포럼 참가자들" loading="lazy">
+        <span class="ab-card-txt"><small>Forum</small><b>예술과 문화유산을<br>함께 공부하는 문화포럼</b></span>
+      </a></li>
+      <li class="reveal"><a href="visit.html">
+        <img src="img/ab-gallery.webp" alt="도자가 가득한 전시실에서 유물을 보며 이야기하는 관람객" loading="lazy">
+        <span class="ab-card-txt"><small>Visit</small><b>방문 전 전화로<br>관람을 문의하세요</b><span class="ab-card-more">051-552-8038</span></span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ③ 소장품 아카이브 -->
+<section class="ab-sec ab-band" id="collection">
+  <div class="wrap">
+    <header class="ab-head reveal"><p class="ab-kicker">Collection Archive</p><h2>소장품 <b>아카이브</b></h2><p>작품을 누르면 여러 각도의 사진과 설명을 볼 수 있습니다.</p></header>
+    <div class="filters" role="group" aria-label="소장품 분류">
+      <button aria-pressed="true" data-f="all">전체</button>
+      <button aria-pressed="false" data-f="청자">청자</button>
+      <button aria-pressed="false" data-f="백자">백자</button>
+      <button aria-pressed="false" data-f="채색·색유">채색·색유</button>
+    </div>
+    <ul class="works" id="works"></ul>
+    <div class="ab-cta dark hm-more"><a class="ab-btn" href="collection.html">소장품 아카이브 전체 보기 <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+
+<!-- ④ 미술관 소개 -->
+<section class="ab-sec" id="about">
+  <div class="wrap ab-greet">
+    <figure class="reveal">
+      <img src="img/ab-director.webp" alt="동백나무가 보이는 창가 탁자에 앉아 있는 관장" loading="lazy">
+    </figure>
+    <div class="reveal">
+      <p class="ab-kicker">About · 미술관 소개</p>
+      <h2>예술과 유물의 만남</h2>
+      <p>팔금산 미술관은 오래된 유물을 눈으로 보는 데서 멈추지 않고, 그 안에 담긴 시간과 아름다움을 함께 생각하는 곳입니다.</p>
+      <p>도자와 금속, 목조 유물을 가까이 두고 감상하며, 강좌와 포럼을 통해 배움을 나눕니다.</p>
+      <div class="ab-cta dark"><a class="ab-btn" href="about.html">미술관 소개 자세히 <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ 공간과 활동 -->
+<section class="ab-sec ab-tight" id="space">
+  <div class="wrap">
+    <header class="ab-head reveal"><p class="ab-kicker">Space &amp; People</p><h2>공간과 활동</h2></header>
+    <ul class="swipe ab-gallery">
+      <li><img src="img/ab-lecture.webp" alt="유물을 들고 설명하는 관장과 귀 기울이는 수강생들" loading="lazy"><span>유물 감상 강좌</span></li>
+      <li><img src="img/ab-forum2.webp" alt="귤과 차를 놓고 이야기를 나누는 포럼 참가자들" loading="lazy"><span>겨울 문화포럼</span></li>
+      <li><img src="img/ab-tea.webp" alt="서가 앞 다회 상차림" loading="lazy"><span>여름 다회</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ⑥ 소식 -->
+<section class="ab-dark ab-sec" id="news">
+  <div class="wrap">
+    <header class="ab-head reveal"><p class="ab-kicker">News</p><h2>미술관 <b>소식</b></h2></header>
+    <div class="ab-hist hm-news">
+      <details open><summary><span class="hm-tag">안내</span><span class="hm-tt">관람시간 · 휴관일 문의</span></summary><p>관람을 원하시면 방문 전에 <a href="tel:051-552-8038">051-552-8038</a>로 연락해 주세요.</p></details>
+      <details><summary><span class="hm-tag">활동</span><span class="hm-tt">범어사 문화기행 · 차향과 묵향</span></summary><p>산사에서 차(茶)와 서예의 정취를 함께 나눈 문화기행입니다.</p></details>
+      <details><summary><span class="hm-tag">활동</span><span class="hm-tt">10기 문화포럼 수료식</span></summary><p>문화포럼 10기 과정을 마무리하는 자리를 가졌습니다.</p></details>
+    </div>
+    <div class="ab-cta hm-more"><a class="ab-btn ghost" href="news.html">소식 전체 보기 <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+
+<!-- ⑦ 오시는 길 -->
+<section class="ab-sec ab-band" id="visit">
+  <div class="wrap">
+    <header class="ab-head reveal"><p class="ab-kicker">Contact</p><h2>오시는 길</h2></header>
+    <div class="ab-contact">
+      <div>
+        <img class="ab-building" src="img/ab-building.webp" alt="파란 하늘 아래 八金山 美術館 간판이 걸린 건물" loading="lazy">
+        <ul class="ab-addr">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>부산광역시 동래구 충렬대로107번길 104</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><a href="tel:051-552-8038">051-552-8038</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M7 18V9l5-4 5 4v9M10 18v-5h4v5"/></svg>1호선 명륜역 5번 출구에서 걸어서 약 15분 · BNK부산은행 옆</li>
+        </ul>
+        <div class="ab-cta dark">
+          <a class="ab-btn" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%B6%A9%EB%A0%AC%EB%8C%80%EB%A1%9C107%EB%B2%88%EA%B8%B8%20104" target="_blank" rel="noopener">네이버 지도 <span aria-hidden="true">↗</span></a>
+          <a class="ab-btn ghost" href="https://map.kakao.com/link/to/%ED%8C%94%EA%B8%88%EC%82%B0%20%EB%AF%B8%EC%88%A0%EA%B4%80,35.2113509,129.0734903" target="_blank" rel="noopener">카카오맵 길찾기 <span aria-hidden="true">↗</span></a>
+          <button type="button" class="ab-btn ghost" id="copyBtn" data-copy="부산광역시 동래구 충렬대로107번길 104" data-status="copyStatus" data-done="주소를 복사했습니다.">주소 복사</button>
+        </div>
+        <p class="status" id="copyStatus" role="status"></p>
+      </div>
+      <div class="map-box ab-map">
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=129.0700%2C35.2093%2C129.0770%2C35.2134&amp;layer=mapnik&amp;marker=35.2113509%2C129.0734903" title="팔금산 미술관 위치 지도" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="img/mark-light.png" alt="八金山 美術館" loading="lazy">
+    <p>팔금산 미술관 · Palgeumsan Museum of Art</p>
+    <p>부산광역시 동래구 충렬대로107번길 104<br>전화 <a href="tel:051-552-8038">051-552-8038</a></p>
+    <p class="copy">© 2026 Palgeumsan Museum of Art. 이미지의 무단 복제와 사용을 금합니다.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="빠른 메뉴">
+  <a href="tel:051-552-8038">전화</a>
+  <a href="visit.html#way">오시는 길</a>
+  <a href="collection.html">소장품</a>
+  <a href="#top">맨 위</a>
+</nav>
+
+
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="about.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

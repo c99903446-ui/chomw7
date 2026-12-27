@@ -1,0 +1,171 @@
+/* 미술관 소개 전용 (about.html). 공통 style.css 위에 덧씌웁니다. 접두어 ab- */
+.ab{--red:#d8402f;--dark:#121311;--dark2:#1c1d1a;--muted:#a9aaa5}
+.ab .lnb{top:104px}
+
+/* ① 첫 화면 */
+.ab-hero{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 80% 10%,#22231f 0%,var(--dark) 60%);color:#fff;min-height:calc(100svh - 104px);display:flex;align-items:flex-end;padding:72px 0 88px}
+.ab-photo{position:absolute;inset:0;margin:0;overflow:hidden}
+.ab-photo img{width:100%;height:100%;object-fit:cover;object-position:58% 40%;animation:ab-zoom 14s ease-out both}
+.ab-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,17,.35) 0%,rgba(18,19,17,.45) 35%,rgba(18,19,17,.86) 68%,rgba(18,19,17,.95) 100%)}
+@keyframes ab-zoom{from{transform:scale(1.08)}to{transform:none}}
+.ab-water{position:absolute;left:-4vw;bottom:-6vw;font:700 clamp(120px,34vw,420px)/1 var(--serif);color:rgba(255,255,255,.04);white-space:nowrap;pointer-events:none}
+.ab-hero-in{position:relative}
+.ab-crumb{color:#a9aaa5;margin-bottom:28px}
+.ab-eyebrow{font-size:12px;letter-spacing:.22em;color:#e9826f;margin-bottom:14px}
+.ab-hero h1{max-width:15em;font-size:clamp(30px,7.6vw,60px);line-height:1.28;font-weight:500;letter-spacing:-.01em}
+.ab-hero h1 em{font-style:normal;color:#fff;background:linear-gradient(transparent 68%,rgba(216,64,47,.55) 68%)}
+.ab-sub{color:#c6c7c2;margin-top:18px;font-size:16px}
+.ab-cta{display:grid;gap:10px;margin-top:32px;max-width:420px}
+.ab-btn{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:0 10px 0 22px;border-radius:30px;background:#fff;color:var(--ink);font-weight:500;font-size:15px;transition:transform .2s,background .2s}
+.ab-btn span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-size:15px}
+.ab-btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.ab-btn:hover{transform:translateY(-2px)}
+.ab-btn:not(:has(span)){justify-content:center;padding:0 22px}
+.ab-cta.dark .ab-btn{background:var(--ink);color:#fff}
+.ab-cta.dark .ab-btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.ab-scroll{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);font-size:12px;letter-spacing:.2em;color:#c6c7c2;padding:8px 8px 28px}
+.ab-scroll::after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:22px;background:#8d8e89;animation:ab-drop 1.8s ease-in-out infinite}
+@keyframes ab-drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* 공통 구역 */
+.ab-dark{background:var(--dark);color:#fff}
+.ab-sec{padding:72px 0}
+.ab-tight{padding-top:8px}
+.ab-band{background:var(--band)}
+.ab-head{margin-bottom:32px}
+.ab-head h2,.ab-greet h2{font-size:clamp(28px,6vw,44px);font-weight:400;line-height:1.3}
+.ab-head h2 b{font-weight:700}
+.ab-head>p:last-child:not(.ab-kicker){color:var(--sub);margin-top:10px;font-size:15px}
+.ab-kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--seal);font-weight:700;margin-bottom:10px}
+.ab-dark .ab-kicker{color:#e9826f}
+.ab-tbd{font-size:13px;color:var(--sub);margin-top:20px;padding-left:12px;border-left:2px solid var(--line)}
+
+/* ② 정체성 문장 */
+.ab-identity{padding:88px 0 72px}
+.ab-fill{font:500 clamp(26px,6.2vw,52px)/1.45 var(--serif);max-width:1000px;letter-spacing:-.01em}
+.ab-fill .w{color:#3e3f3b;transition:color .35s}
+.ab-fill .w.on{color:#fff}
+.ab-intro{display:grid;gap:14px;color:var(--muted);margin:36px 0 56px;max-width:760px}
+
+/* ③ 강점 카드 */
+.ab-cards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}
+.ab-cards::-webkit-scrollbar{display:none}
+.ab-cards li{flex:0 0 74%;scroll-snap-align:start}
+.ab-cards a{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;border-radius:14px;background:var(--dark2)}
+.ab-cards img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.ab-cards a:hover img{transform:scale(1.06)}
+.ab-cards a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.82))}
+.ab-card-txt{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:20px}
+.ab-card-txt small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#e9826f;margin-bottom:6px}
+.ab-card-txt b{display:block;font:500 19px/1.4 var(--serif)}
+.ab-num{display:inline-block;font:700 44px/1.1 var(--serif);margin-top:6px}
+.ab-card-more{display:block;font-size:13px;color:#c6c7c2;margin-top:6px}
+
+/* ④ 인사말 */
+.ab-greet{display:grid;gap:28px}
+.ab-greet figure img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:30% 50%;border-radius:14px}
+.ab-greet h2{margin-bottom:18px}
+#greeting h2{font-size:clamp(28px,4.6vw,44px)}
+.ab-greet .ab-sign{margin-top:24px;text-align:right}
+.ab-greet .ab-sign b{font:500 20px/1.4 var(--serif);margin-left:8px}
+.ab-greet p:not(.ab-kicker):not(.ab-tbd){margin-top:12px;color:#3a3b37}
+
+/* ⑤ 비전 */
+.ab-vmv{display:grid;gap:12px}
+.ab-vmv li{background:var(--dark);color:#fff;border-radius:14px;padding:28px 24px 32px;min-height:240px;display:flex;flex-direction:column}
+.ab-ico{width:56px;height:56px;margin-bottom:auto}
+.ab-ico svg{width:100%;height:100%;fill:none;stroke:var(--red);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ab-vmv small{color:#e9826f;font-size:12px;letter-spacing:.14em;margin-top:28px}
+.ab-vmv h3{font-size:30px;margin:2px 0 10px}
+.ab-vmv p{color:#c6c7c2;font-size:16px}
+
+/* ⑥ 지나온 길 */
+.ab-hist details{border-top:1px solid var(--ink)}
+.ab-hist details:last-child{border-bottom:1px solid var(--ink)}
+.ab-hist summary{display:flex;align-items:center;gap:16px;min-height:76px;cursor:pointer;list-style:none}
+.ab-hist summary::-webkit-details-marker{display:none}
+.ab-hist summary::after{content:"";width:12px;height:12px;margin-left:auto;margin-right:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-4px);transition:transform .25s}
+.ab-hist details[open] summary::after{transform:rotate(225deg) translateY(-2px)}
+.ab-hist .yr{font:500 30px/1 var(--serif)}
+.ab-hist .sm{font-size:14px;color:var(--sub)}
+.ab-hist ul{padding:0 0 22px}
+.ab-hist li{display:grid;grid-template-columns:64px 1fr;padding:8px 0;font-size:16px}
+.ab-hist li b{color:var(--seal);font-weight:500}
+
+/* ⑦ 하는 일 */
+.ab-org{display:grid;gap:8px}
+.ab-tree{position:relative}
+.ab-core{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--red);font:700 18px var(--serif);box-shadow:0 0 0 10px rgba(216,64,47,.15)}
+.ab-branches{position:relative;margin:24px 0 0 47px;padding-left:28px;border-left:1px solid #4a4b46;display:grid;gap:12px}
+.ab-branches li{position:relative;background:var(--dark2);border:1px solid #2f302c;border-radius:10px;padding:16px 18px}
+.ab-branches li::before{content:"";position:absolute;left:-29px;top:50%;width:28px;height:1px;background:#4a4b46}
+.ab-branches small{display:block;font-size:11px;letter-spacing:.12em;color:#e9826f;text-transform:uppercase}
+.ab-branches b{display:block;font:500 18px/1.4 var(--serif);margin:2px 0}
+.ab-branches span{font-size:14px;color:var(--muted)}
+
+/* ⑧ 공간과 활동 */
+.ab-gallery>li{flex-basis:82%}
+.ab-gallery img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
+.ab-gallery span{display:block;font-size:14px;color:var(--sub);margin-top:8px}
+
+/* ⑨ 오시는 길 */
+.ab-contact{display:grid;gap:24px}
+.ab-building{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.ab-addr{margin:20px 0 4px;display:grid;gap:10px}
+.ab-addr li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.ab-addr svg{flex:none;width:22px;height:22px;margin-top:2px;fill:none;stroke:var(--seal);stroke-width:1.6}
+.ab-addr a{text-decoration:underline;text-underline-offset:3px}
+.ab-map{border-radius:12px;overflow:hidden}
+
+/* 나타나는 효과 */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* 태블릿 */
+@media (min-width:768px){
+  .ab .lnb{top:112px}
+
+  .ab-hero{min-height:calc(100svh - 112px);align-items:center;padding:96px 0}
+  .ab-photo img{object-position:70% 45%}
+  .ab-photo::after{background:linear-gradient(90deg,rgba(18,19,17,.92) 0%,rgba(18,19,17,.8) 34%,rgba(18,19,17,.3) 58%,rgba(18,19,17,.08) 100%),linear-gradient(0deg,rgba(18,19,17,.6) 0%,transparent 35%)}
+  .ab-cta{display:flex;flex-wrap:wrap;max-width:none}
+  .ab-sec{padding:112px 0}
+  .ab-tight{padding-top:16px}
+  .ab-identity{padding:140px 0 112px}
+  .ab-intro{grid-template-columns:1fr 1fr;gap:32px;max-width:none}
+  .ab-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0;padding:0;overflow:visible}
+  .ab-greet{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  #greeting .ab-greet{align-items:start}
+  .ab-vmv{grid-template-columns:repeat(3,1fr);gap:16px}
+  .ab-vmv li{min-height:340px}
+  .ab-hist summary{min-height:92px}
+  .ab-hist .yr{font-size:38px}
+  .ab-hist ul{padding-left:120px}
+  .ab-branches{grid-template-columns:1fr 1fr}
+  .ab-gallery{grid-template-columns:repeat(3,1fr)}
+  .ab-contact{grid-template-columns:1fr 1fr;align-items:stretch;gap:40px}
+  .ab-map{aspect-ratio:auto;min-height:420px}
+}
+
+/* 데스크톱 */
+@media (min-width:1100px){
+  .ab-cards{grid-template-columns:repeat(4,1fr)}
+  .ab-cards li:nth-child(even) a{margin-top:48px}
+  .ab-identity{padding-bottom:160px}
+  .ab-org{grid-template-columns:4fr 8fr;align-items:center;gap:40px}
+  .ab-tree{display:grid;grid-template-columns:140px 1fr;align-items:center}
+  .ab-core{width:130px;height:130px;font-size:22px;position:relative;z-index:1}
+  .ab-branches{margin:0;padding-left:44px;grid-template-columns:1fr}
+  .ab-branches::before{content:"";position:absolute;left:-10px;top:50%;width:10px;height:1px;background:#4a4b46}
+  .ab-branches li::before{left:-45px;width:44px}
+  .ab-branches li{display:grid;grid-template-columns:200px 1fr;align-items:center;column-gap:16px;padding:18px 22px}
+  .ab-branches li small{grid-column:1}
+  .ab-branches li b{grid-column:1;grid-row:2}
+  .ab-branches li span{grid-column:2;grid-row:1/3}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .ab-photo img,.ab-scroll::after{animation:none}
+  .js .reveal{opacity:1;transform:none}
+  .ab-fill .w{color:#fff}
+}

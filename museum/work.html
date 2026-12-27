@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>소장품 상세 · 팔금산 미술관</title>
+<meta name="description" content="팔금산 미술관 소장품 상세 정보">
+<meta name="theme-color" content="#141513">
+<meta property="og:title" content="소장품 상세 · 팔금산 미술관">
+<meta property="og:description" content="팔금산 미술관 소장품 상세 정보">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="header" id="header">
+  <div class="header-row">
+    <button class="icon-btn" id="menuBtn" aria-label="전체메뉴 열기" aria-expanded="false" aria-controls="drawer"><span class="burger"></span></button>
+    <a class="logo" href="index.html" aria-label="팔금산 미술관 처음으로">
+      <img src="img/mark-light.png" alt="八金山 美術館">
+    </a>
+    <a class="icon-btn" href="tel:051-552-8038" aria-label="전화 걸기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+    </a>
+  </div>
+  <nav class="gnb" aria-label="주 메뉴">
+    <a href="collection.html" aria-current="page">소장품</a>
+    <a href="about.html">미술관 소개</a>
+    <a href="programs.html">프로그램</a>
+    <a href="news.html">소식</a>
+    <a href="visit.html">관람안내</a>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="전체메뉴">
+    <a href="collection.html" aria-current="page"><b>소장품</b><small>청자 · 백자 · 채색·색유</small></a>
+    <a href="about.html"><b>미술관 소개</b><small>예술과 유물의 만남</small></a>
+    <a href="programs.html"><b>프로그램</b><small>강좌 · 문화포럼 · 심포지엄 · 문화기행</small></a>
+    <a href="news.html"><b>소식</b><small>안내와 활동</small></a>
+    <a href="visit.html"><b>관람안내</b><small>관람시간 · 오시는 길 · 자주 묻는 질문</small></a>
+  </nav>
+</div>
+<main id="main">
+<span id="top"></span>
+<div class="page-head">
+  <div class="wrap"><ol class="crumb" aria-label="현재 위치"><li><a href="index.html">홈</a></li><li><a href="collection.html">소장품 아카이브</a></li><li aria-current="page" id="crumbName">소장품 상세</li></ol></div>
+</div>
+<div class="wrap">
+  <article class="work" id="work">
+    <div>
+      <div class="stage">
+        <div class="v-track" id="track" tabindex="0" aria-label="작품 사진. 옆으로 밀어 넘기기"></div>
+        <span class="pos" id="pos" aria-live="polite"></span>
+        <button class="zoom" id="zoomBtn" aria-label="사진 크게 보기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+      <div class="thumbs" id="thumbs" role="group" aria-label="사진 고르기"></div>
+    </div>
+    <div class="work-info">
+      <p class="v-cat" id="cat"></p>
+      <h1 id="name">소장품</h1>
+      <p class="desc" id="desc"></p>
+      <dl class="meta" id="meta"></dl>
+      <div class="tip" id="tip"></div>
+      <div class="work-actions">
+        <button class="btn" id="shareBtn" type="button">작품 공유하기</button>
+        <a class="btn line" href="collection.html">목록으로</a>
+      </div>
+      <p class="status" id="shareStatus" role="status"></p>
+    </div>
+  </article>
+  <nav class="pager" id="pager" aria-label="이전·다음 작품"></nav>
+</div>
+<section class="sec" id="related">
+  <div class="wrap">
+    <header class="sec-head rule"><h2 id="relTitle">같은 분류의 작품</h2></header>
+    <ul class="works" id="relWorks"></ul>
+  </div>
+</section>
+</main>
+<dialog class="viewer full" id="viewer" aria-label="작품 사진 크게 보기">
+  <button class="close" id="vClose" aria-label="닫기">&times;</button>
+  <div class="v-track" id="vTrack"></div>
+</dialog>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="img/mark-light.png" alt="八金山 美術館" loading="lazy">
+    <p>팔금산 미술관 · Palgeumsan Museum of Art</p>
+    <p>부산광역시 동래구 충렬대로107번길 104<br>전화 <a href="tel:051-552-8038">051-552-8038</a></p>
+    <p class="copy">© 2026 Palgeumsan Museum of Art. 이미지의 무단 복제와 사용을 금합니다.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="빠른 메뉴">
+  <a href="tel:051-552-8038">전화</a>
+  <a href="visit.html#way">오시는 길</a>
+  <a href="collection.html">소장품</a>
+  <a href="#top">맨 위</a>
+</nav>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="work.js"></script>
+</body>
+</html>
