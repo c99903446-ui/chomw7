@@ -65,6 +65,9 @@
 .ab-greet{display:grid;gap:28px}
 .ab-greet figure img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:30% 50%;border-radius:14px}
 .ab-greet h2{margin-bottom:18px}
+#greeting h2{font-size:clamp(28px,4.6vw,44px)}
+.ab-greet .ab-sign{margin-top:24px;text-align:right}
+.ab-greet .ab-sign b{font:500 20px/1.4 var(--serif);margin-left:8px}
 .ab-greet p:not(.ab-kicker):not(.ab-tbd){margin-top:12px;color:#3a3b37}
 
 /* ⑤ 비전 */
@@ -132,6 +135,7 @@
   .ab-intro{grid-template-columns:1fr 1fr;gap:32px;max-width:none}
   .ab-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0;padding:0;overflow:visible}
   .ab-greet{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  #greeting .ab-greet{align-items:start}
   .ab-vmv{grid-template-columns:repeat(3,1fr);gap:16px}
   .ab-vmv li{min-height:340px}
   .ab-hist summary{min-height:92px}
