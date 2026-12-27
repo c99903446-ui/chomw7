@@ -1,0 +1,66 @@
+/* 메인 페이지 전용 (index.html). style.css·about.css 위에 덧씌웁니다. 접두어 hm- */
+
+/* ① 첫 화면: 작품 사진이 겹쳐서 바뀜 */
+.hm-hero{background:var(--dark)}
+.hm-slide{opacity:0;transition:opacity 1.2s ease;height:52%}
+.hm-slide.is-on{opacity:1}
+.hm-slide img{object-position:50% 40%;animation:none;filter:brightness(.82) contrast(1.06)}
+.hm-slide.is-on img{animation:ab-zoom 9s ease-out both}
+.hm-slide::after{background:linear-gradient(180deg,rgba(18,19,17,0) 45%,rgba(18,19,17,.7) 80%,var(--dark) 100%)}
+.hm-slide figcaption{position:absolute;right:var(--pad);top:16px;z-index:1;font-size:12px;letter-spacing:.08em;color:#fff;background:rgba(18,19,17,.55);padding:6px 12px;border-radius:20px}
+.hm-hero{padding-top:0;padding-bottom:64px}
+.hm-hero .ab-hero-in{padding-top:min(40vh,340px)}
+.hm-hero .ab-eyebrow i{display:none;font-style:normal}
+.hm-hero .ab-cta{margin-top:24px}
+.hm-ctrl{margin-top:20px}
+.hm-ctrl{display:flex;align-items:center;gap:6px;margin-top:28px;color:#c6c7c2;font-size:13px}
+.hm-ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);color:#fff;font-size:22px;line-height:1;display:grid;place-items:center;background:transparent}
+.hm-ctrl button:hover{background:rgba(255,255,255,.1)}
+.hm-ctrl #count{min-width:44px;text-align:center;font-variant-numeric:tabular-nums}
+.hm-pause::before{content:"";width:10px;height:12px;border-left:3px solid #fff;border-right:3px solid #fff;box-sizing:border-box}
+.hm-pause[aria-pressed="true"]::before{width:0;height:0;border:0;border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.hm-bar{flex:1;max-width:140px;height:2px;background:rgba(255,255,255,.2);margin-left:10px;overflow:hidden}
+.hm-bar i{display:block;height:100%;background:var(--red);transform-origin:left;transform:scaleX(0)}
+@keyframes hm-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ③ 소장품 */
+.hm-more{margin-top:40px;justify-content:center}
+.hm-more .ab-btn{max-width:360px;margin-inline:auto;width:100%}
+
+/* ⑥ 소식 (어두운 바탕) */
+.hm-news details{border-color:#4a4b46}
+.hm-news summary{min-height:72px}
+.hm-tag{flex:none;font-size:12px;letter-spacing:.1em;color:#e9826f;border:1px solid rgba(233,130,111,.5);border-radius:20px;padding:3px 10px}
+.hm-tt{font:500 18px/1.45 var(--serif)}
+.hm-news p{padding:0 0 22px;color:#c6c7c2}
+.hm-news a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.ab-dark .hm-more .ab-btn.ghost{background:rgba(255,255,255,.06)}
+
+/* ⑦ 오시는 길 */
+.hm .ab-cta button.ab-btn{cursor:pointer;font:inherit;font-weight:500}
+.hm .status{margin-top:10px;font-size:14px;color:var(--seal)}
+
+@media (min-width:768px){
+  .hm-slide{left:auto;width:52%;height:100%}
+  .hm-slide img{object-position:50% 50%}
+  .hm-slide::after{background:linear-gradient(90deg,var(--dark) 0%,rgba(18,19,17,.7) 16%,rgba(18,19,17,.15) 40%,rgba(18,19,17,0) 60%),linear-gradient(0deg,rgba(18,19,17,.55) 0%,transparent 30%),linear-gradient(180deg,rgba(18,19,17,.35) 0%,transparent 18%)}
+  .hm-slide figcaption{top:auto;bottom:28px;right:28px}
+  .hm-hero{padding:96px 0}
+  .hm-hero .ab-hero-in{padding-top:0}
+  .hm-hero .ab-eyebrow i{display:inline}
+  .hm-news summary{min-height:84px}
+  .hm-tt{font-size:20px}
+  .hm-news p{padding-left:76px}
+  .hm-more .ab-btn{width:auto}
+}
+@media (min-width:768px) and (max-width:1099px){
+  .hm-hero h1{font-size:44px}
+  .hm-slide{width:48%}
+}
+@media (min-width:1100px){
+  .hm-slide{width:46%;right:4%}
+}
+@media (prefers-reduced-motion:reduce){
+  .hm-slide{transition:none}
+  .hm-slide.is-on img{animation:none}
+}
